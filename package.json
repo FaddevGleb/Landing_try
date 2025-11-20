@@ -1,0 +1,24 @@
+{
+  "name": "ai-consult",
+  "version": "1.0.0",
+  "description": "AI Consult - стратегический AI-консалтинг под ключ - футуристичный лендинг",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "NODE_ENV=production node src/server.js",
+    "watch": "nodemon src/server.js",
+    "build": "echo 'Build complete - static files ready'"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "main": "index.js",
+  "keywords": ["ai", "consulting", "landing", "futuristic"],
+  "author": "",
+  "license": "ISC"
+}
+
